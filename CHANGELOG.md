@@ -1,3 +1,19 @@
+# [3.0.0](https://github.com/CoCreateJS/cosmosdb/compare/v2.0.2...v3.0.0) (2026-12-04)
+
+
+* feat!: use camelCase identity fields ([f3cbd73](https://github.com/CoCreateJS/cosmosdb/commit/f3cbd7364ab6cd4b8ca3f7c6d0486dfca4350e1b))
+
+
+### Bug Fixes
+
+* standardize execute database payloads ([e923556](https://github.com/CoCreateJS/cosmosdb/commit/e923556d0011cfb95b2dec598accd45c959601f4))
+* update server dependencies and database behavior ([dc72015](https://github.com/CoCreateJS/cosmosdb/commit/dc72015ea56f0ccc369321856d261ac77b5a6a4e))
+
+
+### BREAKING CHANGES
+
+* Replace organization_id and user_id contracts with organizationId and userId.
+
 ## [2.0.2](https://github.com/CoCreateJS/cosmosdb/compare/v2.0.1...v2.0.2) (2026-11-07)
 
 
