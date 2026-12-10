@@ -1,3 +1,10 @@
+## [3.0.1](https://github.com/CoCreateJS/cosmosdb/compare/v3.0.0...v3.0.1) (2026-12-10)
+
+
+### Bug Fixes
+
+* update dependencies and release automation ([56c5b29](https://github.com/CoCreateJS/cosmosdb/commit/56c5b296ab00598de0712bda7ad15a02b7636df6))
+
 # [3.0.0](https://github.com/CoCreateJS/cosmosdb/compare/v2.0.2...v3.0.0) (2026-12-04)
 
 
